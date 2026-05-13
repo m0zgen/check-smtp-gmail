@@ -8,3 +8,14 @@ This script checks the connection to `smtp.gmail.com` on port `465` using `opens
 ./check-smtp.sh
 ```
 
+### Results
+
+Successful connection will output:
+```
+CONNECTION ESTABLISHED | IP: <IP_ADDRESS>
+```
+
+Failed connection will output:
+```
+NOT CONNECT | IP: <IP_ADDRESS>
+```
